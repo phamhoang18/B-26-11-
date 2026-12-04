@@ -4,7 +4,7 @@
 - **Họ và tên:** Phạm Huy Hoàng
 - **Mã số sinh viên:** 24810340415
 - **Lớp:** D19CNPM3
-- BÀI 6.8: HỆ THỐNG QUẢN LÝ BÀN BIDA & DỊCH VỤ GIẢI TRÍ (BILLIARDS CLUB MANAGEMENT SYSTEM)
+- BÀI TẬP 6.6: HỆ THỐNG MDI ĐIỀU HÀNH MẠNG LƯỚI CÂY ATM NGÂN HÀNG (KIẾN TRÚC MDI & ASYNC/AWAIT)
 
 ---
 
